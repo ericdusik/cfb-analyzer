@@ -1,0 +1,1107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Football Picks - Week November 05, 2025</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #2d3748;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #4a5568;
+            border-left: 5px solid #667eea;
+            padding-left: 15px;
+            margin-top: 40px;
+        }
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .stat-card .number {
+            font-size: 36px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .stat-card .label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .game-card {
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            background: #f7fafc;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .game-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .game-card.high-confidence {
+            border-color: #48bb78;
+            background: #f0fff4;
+        }
+        .game-card.disagreement {
+            border-color: #ed8936;
+            background: #fffaf0;
+        }
+        .game-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .matchup {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2d3748;
+        }
+        .date {
+            color: #718096;
+            font-size: 14px;
+        }
+        .pick {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px 0;
+        }
+        .pick.disagreement {
+            background: #ed8936;
+        }
+        .details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .detail {
+            font-size: 13px;
+            color: #4a5568;
+        }
+        .detail strong {
+            display: block;
+            color: #2d3748;
+            margin-bottom: 3px;
+        }
+        .confidence-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .confidence-high {
+            background: #48bb78;
+            color: white;
+        }
+        .confidence-medium {
+            background: #ecc94b;
+            color: #2d3748;
+        }
+        .dual-confidence {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin: 15px 0;
+            padding: 12px;
+            background: #f7fafc;
+            border-radius: 8px;
+        }
+        .conf-score {
+            flex: 1;
+            text-align: center;
+        }
+        .conf-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #718096;
+            margin-bottom: 5px;
+        }
+        .conf-value {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .base-score {
+            color: #4299e1;
+        }
+        .enhanced-score {
+            color: #48bb78;
+        }
+        .sauce-factors {
+            margin-top: 10px;
+            padding: 10px;
+            background: #fef5e7;
+            border-left: 3px solid #f39c12;
+            border-radius: 5px;
+        }
+        .sauce-title {
+            font-weight: bold;
+            color: #d68910;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+        .sauce-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            margin: 3px;
+            background: #fff;
+            border: 1px solid #f39c12;
+            border-radius: 12px;
+            font-size: 11px;
+            color: #856404;
+        }
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #e2e8f0;
+            text-align: center;
+            color: #718096;
+            font-size: 14px;
+        }
+        .methodology {
+            background: #edf2f7;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .methodology h3 {
+            color: #2d3748;
+            margin-top: 0;
+        }
+        .methodology ul {
+            color: #4a5568;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏈 College Football Picks - Week of November 05, 2025</h1>
+        
+        <div class="summary">
+            <div class="stat-card">
+                <div class="label">Games Analyzed</div>
+                <div class="number">85</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">High Confidence</div>
+                <div class="number">32</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Model Agreement</div>
+                <div class="number">64.7%</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Edge Plays</div>
+                <div class="number">21</div>
+            </div>
+        </div>
+
+        <div class="methodology">
+            <h3>📊 Methodology</h3>
+            <ul>
+                <li><strong>Data Sources:</strong> Talisman Red predictions + LazIndex power ratings</li>
+                <li><strong>Filtering:</strong> Removed FCS games, service academies, and low-volume conferences</li>
+                <li><strong>High Confidence:</strong> Both models agree + spread ≥7 points</li>
+                <li><strong>Edge Plays:</strong> Models disagree significantly (potential value bets)</li>
+                <li><strong>Confidence Score:</strong> Combination of spread, power differential, and model agreement</li>
+            </ul>
+        </div>
+
+        <h2>🎯 Top High-Confidence Picks</h2>
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Southern U. Alcorn @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">2.22</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">2.22</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: St by 18.2 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #497<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 1-8<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 66.8<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    44.0 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">UNC-Charlotte East @ Carolina</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">2.16</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">2.16</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Carolina by 35.9 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #259<br>
+                    Home: #46
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 1-7<br>
+                    Home: 5-3
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 89.2<br>
+                    Home: 115.5
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    50.7 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Weber St Montana @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">2.08</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">2.08</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: St by 35.0 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #41<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 9-0<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 107.8<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    65.1 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Indiana Penn @ State</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.80</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.80</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Indiana Penn by 17.7 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #1<br>
+                    Home: #237
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 9-0<br>
+                    Home: 1-7
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 135.4<br>
+                    Home: 91.0
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    51.2 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Ohio State @ Purdue</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.80</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.80</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Ohio State by 28.3 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #2<br>
+                    Home: #105
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 8-0<br>
+                    Home: 2-7
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 131.6<br>
+                    Home: 108.4
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    39.6 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Syracuse Miami @ FL</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.71</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.71</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: FL by 26.9 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #110<br>
+                    Home: #12
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 3-6<br>
+                    Home: 6-2
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 104.9<br>
+                    Home: 126.7
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    58.0 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Stonehill Central Conn @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.58</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.58</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: St by 7.8 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #340<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 3-6<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 78.2<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    31.5 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Murray St Northern @ Iowa</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.56</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.56</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Iowa by 13.0 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #429<br>
+                    Home: #32
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 0-9<br>
+                    Home: 6-2
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 76.7<br>
+                    Home: 118.9
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    49.1 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">California @ Louisville</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.42</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.42</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Louisville by 22.5 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #93<br>
+                    Home: #20
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 5-4<br>
+                    Home: 7-1
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 103.7<br>
+                    Home: 119.7
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    58.9 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        
+        <div class="game-card high-confidence">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Northwestern Southern @ Cal</div>
+                    <div class="date">07-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">1.28</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">1.28</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick ">
+                ⭐ PICK: Cal by 19.6 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #57<br>
+                    Home: #14
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 5-3<br>
+                    Home: 6-2
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 111.2<br>
+                    Home: 126.2
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    55.7 points
+                </div>
+                
+            </div>
+            
+            
+        </div>
+        <h2>🎲 Interesting Edge Plays (Model Disagreements)</h2><p style="color: #4a5568; font-style: italic;">These games show significant disagreement between models. Could indicate value bets, but higher risk.</p>
+        <div class="game-card disagreement">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Butler Morehead @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">0.00</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">0.00</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick disagreement">
+                ⭐ PICK: Butler Morehead by 11.5 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #258<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 5-4<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 80.9<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    54.5 points
+                </div>
+                
+            </div>
+            
+            
+                <div style="background: #fed7d7; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>⚠️ Model Disagreement:</strong><br>
+                    LazIndex prefers: St (Power diff: 50.7)
+                </div>
+            
+        </div>
+        
+        <div class="game-card disagreement">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Florida A&M Arkansas-Pine @ Bluff</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">0.00</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">0.00</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick disagreement">
+                ⭐ PICK: Bluff by 9.1 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #54<br>
+                    Home: #391
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 3-5<br>
+                    Home: 4-5
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 117.0<br>
+                    Home: 71.3
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    58.6 points
+                </div>
+                
+            </div>
+            
+            
+                <div style="background: #fed7d7; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>⚠️ Model Disagreement:</strong><br>
+                    LazIndex prefers: Florida A&M Arkansas-Pine (Power diff: 45.7)
+                </div>
+            
+        </div>
+        
+        <div class="game-card disagreement">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Nicholls St Texas-Rio Grande @ Val</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">0.00</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">0.00</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick disagreement">
+                ⭐ PICK: Val by 13.1 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #21<br>
+                    Home: #254
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 7-2<br>
+                    Home: 5-3
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 121.1<br>
+                    Home: 83.4
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    54.2 points
+                </div>
+                
+            </div>
+            
+            
+                <div style="background: #fed7d7; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>⚠️ Model Disagreement:</strong><br>
+                    LazIndex prefers: Nicholls St Texas-Rio Grande (Power diff: 37.7)
+                </div>
+            
+        </div>
+        
+        <div class="game-card disagreement">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Delaware St Morgan @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">0.00</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">0.00</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick disagreement">
+                ⭐ PICK: Delaware St Morgan by 5.3 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #139<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 4-4<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 97.0<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    45.4 points
+                </div>
+                
+            </div>
+            
+            
+                <div style="background: #fed7d7; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>⚠️ Model Disagreement:</strong><br>
+                    LazIndex prefers: St (Power diff: 34.6)
+                </div>
+            
+        </div>
+        
+        <div class="game-card disagreement">
+            <div class="game-header">
+                <div>
+                    <div class="matchup">Sacramento St Portland @ St</div>
+                    <div class="date">08-Nov-2025</div>
+                </div>
+            </div>
+            
+            
+        <div class="dual-confidence">
+            <div class="conf-score">
+                <div class="conf-label">Base Confidence</div>
+                <div class="conf-value base-score">0.00</div>
+                <small style="color: #718096;">Models Only</small>
+            </div>
+            <div style="font-size: 24px; color: #cbd5e0;">→</div>
+            <div class="conf-score">
+                <div class="conf-label">Enhanced</div>
+                <div class="conf-value enhanced-score">0.00</div>
+                <small style="color: #718096;">With Context</small>
+            </div>
+        </div>
+        
+            
+            
+            <div class="pick disagreement">
+                ⭐ PICK: Sacramento St Portland by 15.9 points
+            </div>
+            
+            <div class="details">
+                <div class="detail">
+                    <strong>Rankings</strong>
+                    Away: #131<br>
+                    Home: #2
+                </div>
+                <div class="detail">
+                    <strong>Records</strong>
+                    Away: 5-4<br>
+                    Home: 8-0
+                </div>
+                <div class="detail">
+                    <strong>Power Ratings</strong>
+                    Away: 97.9<br>
+                    Home: 131.6
+                </div>
+                <div class="detail">
+                    <strong>Projected Total</strong>
+                    42.8 points
+                </div>
+                
+            </div>
+            
+            
+                <div style="background: #fed7d7; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>⚠️ Model Disagreement:</strong><br>
+                    LazIndex prefers: St (Power diff: 33.7)
+                </div>
+            
+        </div>
+        
+
+        <div class="footer">
+            <p>Generated on 2025-11-05 03:17 PM</p>
+            <p>Data from Talisman Red & LazIndex | Analysis by AI-Powered Sports Analytics</p>
+            <p><em>For educational purposes only. Past performance does not guarantee future results.</em></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+away_team,home_team,predicted_winner,spread,win_probability,favorite,source,scraped_at
+Massachusetts,@ Akron,home,21.01,89,@ Akron,Sagarin,2025-11-05T22:39:51.161086
+Miami-Ohio,@ Ohio,home,6.75,67,@ Ohio,Sagarin,2025-11-05T22:39:51.161102
+Kent,@ Ball State,home,10.77,75,@ Ball State,Sagarin,2025-11-05T22:39:51.161106
+Northern,@ Toledo,home,18.12,86,@ Toledo,Sagarin,2025-11-05T22:39:51.161109
+Georgia,@ Appalachian State,home,6.36,66,@ Appalachian State,Sagarin,2025-11-05T22:39:51.161113
+UTSA,@ South Florida,home,18.79,87,@ South Florida,Sagarin,2025-11-05T22:39:51.161115
+Houston,Central,away,12.48,78,Houston,Sagarin,2025-11-05T22:39:51.161119
+Tulane,@ Memphis,home,14.54,81,@ Memphis,Sagarin,2025-11-05T22:39:51.161122
+Northwestern,@ Southern California,home,23.71,91,@ Southern California,Sagarin,2025-11-05T22:39:51.161125
+Harvard,Columbia,away,20.86,89,Harvard,Sagarin,2025-11-05T22:39:51.161128
+LSU,@ Alabama,home,16.34,84,@ Alabama,Sagarin,2025-11-05T22:39:51.161130
+Kansas,@ Arizona,home,6.0,66,@ Arizona,Sagarin,2025-11-05T22:39:51.161133
+Southern,@ Arkansas State,home,1.16,53,@ Arkansas State,Sagarin,2025-11-05T22:39:51.161136
+Temple,@ Army West Point,home,9.17,72,@ Army West Point,Sagarin,2025-11-05T22:39:51.161139
+SMU,Boston,away,25.26,92,SMU,Sagarin,2025-11-05T22:39:51.161142
+Florida State,Clemson,away,5.36,64,Florida State,Sagarin,2025-11-05T22:39:51.161151
+Georgia,@ Coastal Carolina,home,23.02,90,@ Coastal Carolina,Sagarin,2025-11-05T22:39:51.161154
+UNLV,Colorado,away,8.11,70,UNLV,Sagarin,2025-11-05T22:39:51.161157
+Duke,@ Connecticut,home,3.04,58,@ Connecticut,Sagarin,2025-11-05T22:39:51.161159
+Charlotte,@ East Carolina,home,30.29,94,@ East Carolina,Sagarin,2025-11-05T22:39:51.161162
+Bowling Green,Eastern,away,2.2,56,Bowling Green,Sagarin,2025-11-05T22:39:51.161165
+Tulsa,@ Florida Atlantic,home,4.04,61,@ Florida Atlantic,Sagarin,2025-11-05T22:39:51.161168
+San Diego State,Hawai'i,away,9.07,72,San Diego State,Sagarin,2025-11-05T22:39:51.161171
+Oregon,Iowa,away,6.0,66,Oregon,Sagarin,2025-11-05T22:39:51.161173
+Florida,Kentucky,away,0.49,51,Florida,Sagarin,2025-11-05T22:39:51.161176
+Missouri,@ Liberty,home,4.17,61,@ Liberty,Sagarin,2025-11-05T22:39:51.161179
+Texas,@ Louisiana-Lafayette,home,0.04,50,@ Louisiana-Lafayette,Sagarin,2025-11-05T22:39:51.161182
+California,@ Louisville,home,25.78,92,@ Louisville,Sagarin,2025-11-05T22:39:51.161185
+James Madison,Marshall,away,9.65,73,James Madison,Sagarin,2025-11-05T22:39:51.161187
+Syracuse,@ Miami-Florida,home,27.39,93,@ Miami-Florida,Sagarin,2025-11-05T22:39:51.161190
+Fla. International,Middle,away,2.41,57,Fla. International,Sagarin,2025-11-05T22:39:51.161193
+The,@ Mississippi,home,44.01,97,@ Mississippi,Sagarin,2025-11-05T22:39:51.161196
+Georgia,Mississippi,away,10.81,76,Georgia,Sagarin,2025-11-05T22:39:51.161199
+Texas A&M,Missouri,away,13.65,80,Texas A&M,Sagarin,2025-11-05T22:39:51.161201
+Kennesaw State,New,away,11.73,77,Kennesaw State,Sagarin,2025-11-05T22:39:51.161205
+Stanford,@ North Carolina,home,6.39,66,@ North Carolina,Sagarin,2025-11-05T22:39:51.161208
+Navy,@ Notre Dame,home,23.75,91,@ Notre Dame,Sagarin,2025-11-05T22:39:51.161211
+Sam,@ Oregon State,home,19.49,87,@ Oregon State,Sagarin,2025-11-05T22:39:51.161213
+Indiana,Penn,away,34.15,95,Indiana,Sagarin,2025-11-05T22:39:51.161216
+Ohio State,Purdue,away,33.06,95,Ohio State,Sagarin,2025-11-05T22:39:51.161219
+UAB,@ Rice,home,5.96,66,@ Rice,Sagarin,2025-11-05T22:39:51.161221
+Maryland,@ Rutgers,home,5.33,64,@ Rutgers,Sagarin,2025-11-05T22:39:51.161224
+Air,@ San Jose State,home,8.11,70,@ San Jose State,Sagarin,2025-11-05T22:39:51.161227
+Iowa,@ TCU,home,5.91,65,@ TCU,Sagarin,2025-11-05T22:39:51.161229
+BYU,@ Texas Tech,home,11.77,77,@ Texas Tech,Sagarin,2025-11-05T22:39:51.161232
+Jacksonville State,UTEP,away,4.58,62,Jacksonville State,Sagarin,2025-11-05T22:39:51.161234
+Nebraska,UCLA,away,12.64,79,Nebraska,Sagarin,2025-11-05T22:39:51.161237
+Nevada,@ Utah State,home,13.13,79,@ Utah State,Sagarin,2025-11-05T22:39:51.161239
+Auburn,@ Vanderbilt,home,16.11,84,@ Vanderbilt,Sagarin,2025-11-05T22:39:51.161242
+Wake,@ Virginia,home,24.7,91,@ Virginia,Sagarin,2025-11-05T22:39:51.161244
+Colorado,@ West Virginia,home,4.21,61,@ West Virginia,Sagarin,2025-11-05T22:39:51.161247
+Washington,Wisconsin,away,23.07,90,Washington,Sagarin,2025-11-05T22:39:51.161250
+Louisiana Tech,Delaware,away,2.66,57,Louisiana Tech,Sagarin,2025-11-05T22:39:51.161253
+Utah,@ Abilene Christian,home,23.63,91,@ Abilene Christian,Sagarin,2025-11-05T22:39:51.161256
+Prairie View A&M,Alabama,away,2.55,57,Prairie View A&M,Sagarin,2025-11-05T22:39:51.161260
+Texas,@ Alabama State,home,15.15,82,@ Alabama State,Sagarin,2025-11-05T22:39:51.161263
+Bryant,@ Albany-NY,home,4.87,63,@ Albany-NY,Sagarin,2025-11-05T22:39:51.161265
+Southern,@ Alcorn State,home,10.94,76,@ Alcorn State,Sagarin,2025-11-05T22:39:51.161268
+Florida,@ Ark.-Pine Bluff,home,4.61,62,@ Ark.-Pine Bluff,Sagarin,2025-11-05T22:39:51.161276
+Central,@ Austin Peay,home,15.01,82,@ Austin Peay,Sagarin,2025-11-05T22:39:51.161280
+Yale,Brown,away,4.96,63,Yale,Sagarin,2025-11-05T22:39:51.161282
+William & Mary,Campbell,away,11.5,77,William & Mary,Sagarin,2025-11-05T22:39:51.161285
+Stonehill,@ Central Connecticut,home,5.2,64,@ Central Connecticut,Sagarin,2025-11-05T22:39:51.161288
+Furman,Chattanooga,away,1.67,55,Furman,Sagarin,2025-11-05T22:39:51.161291
+Princeton,@ Dartmouth,home,10.34,75,@ Dartmouth,Sagarin,2025-11-05T22:39:51.161294
+Presbyterian College,Davidson,away,18.37,86,Presbyterian College,Sagarin,2025-11-05T22:39:51.161297
+St.,@ Drake,home,1.57,54,@ Drake,Sagarin,2025-11-05T22:39:51.161299
+Tennessee Tech,Eastern,away,14.28,81,Tennessee Tech,Sagarin,2025-11-05T22:39:51.161302
+Southern Utah,Eastern,away,8.02,70,Southern Utah,Sagarin,2025-11-05T22:39:51.161305
+Rhode Island,Elon,away,4.1,61,Rhode Island,Sagarin,2025-11-05T22:39:51.161307
+Bucknell,Fordham,away,2.17,56,Bucknell,Sagarin,2025-11-05T22:39:51.161310
+SE,@ Gardner-Webb,home,15.28,82,@ Gardner-Webb,Sagarin,2025-11-05T22:39:51.161312
+Richmond,Georgetown,away,1.41,54,Richmond,Sagarin,2025-11-05T22:39:51.161315
+Bethune-Cookman,@ Grambling State,home,4.6,62,@ Grambling State,Sagarin,2025-11-05T22:39:51.161319
+Maine,Hampton,away,14.96,82,Maine,Sagarin,2025-11-05T22:39:51.161322
+Stephen F. Austin,Houston,away,20.69,88,Stephen F. Austin,Sagarin,2025-11-05T22:39:51.161324
+UC,@ Idaho,home,1.42,54,@ Idaho,Sagarin,2025-11-05T22:39:51.161327
+Cal,@ Idaho State,home,6.14,66,@ Idaho State,Sagarin,2025-11-05T22:39:51.161330
+Illinois State,Indiana,away,6.69,67,Illinois State,Sagarin,2025-11-05T22:39:51.161333
+Colgate,@ Lafayette,home,8.55,71,@ Lafayette,Sagarin,2025-11-05T22:39:51.161336
+SE,@ Lamar,home,7.75,70,@ Lamar,Sagarin,2025-11-05T22:39:51.161338
+Holy,@ Lehigh,home,31.43,95,@ Lehigh,Sagarin,2025-11-05T22:39:51.161341
+Duquesne,@ LIU Post,home,3.41,59,@ LIU Post,Sagarin,2025-11-05T22:39:51.161344
+Stetson,@ Marist,home,16.71,84,@ Marist,Sagarin,2025-11-05T22:39:51.161346
+Jackson State,Miss.,away,12.09,78,Jackson State,Sagarin,2025-11-05T22:39:51.161349
+New,@ Monmouth-NJ,home,13.97,81,@ Monmouth-NJ,Sagarin,2025-11-05T22:39:51.161352
+Eastern,@ Montana,home,27.1,93,@ Montana,Sagarin,2025-11-05T22:39:51.161354
+Weber,@ Montana State,home,32.74,95,@ Montana State,Sagarin,2025-11-05T22:39:51.161357
+Butler,Morehead,away,4.48,62,Butler,Sagarin,2025-11-05T22:39:51.161360
+Delaware State,Morgan,away,7.13,68,Delaware State,Sagarin,2025-11-05T22:39:51.161363
+West Georgia,North,away,13.16,79,West Georgia,Sagarin,2025-11-05T22:39:51.161365
+Norfolk,@ NC Central,home,16.74,84,@ NC Central,Sagarin,2025-11-05T22:39:51.161368
+North Dakota State,North,away,11.36,76,North Dakota State,Sagarin,2025-11-05T22:39:51.161371
+Northern,@ Northern Arizona,home,14.16,81,@ Northern Arizona,Sagarin,2025-11-05T22:39:51.161375
+Murray,@ Northern Iowa,home,14.15,81,@ Northern Iowa,Sagarin,2025-11-05T22:39:51.161378
+Incarnate Word,Northwestern,away,13.42,80,Incarnate Word,Sagarin,2025-11-05T22:39:51.161381
+Cornell,@ Pennsylvania,home,13.67,80,@ Pennsylvania,Sagarin,2025-11-05T22:39:51.161384
+Sacramento State,Portland,away,15.42,83,Sacramento State,Sagarin,2025-11-05T22:39:51.161386
+Wagner,@ Robert Morris,home,2.36,56,@ Robert Morris,Sagarin,2025-11-05T22:39:51.161389
+Mercyhurst,Saint,away,8.12,70,Mercyhurst,Sagarin,2025-11-05T22:39:51.161392
+East Tennessee State,Samford,away,12.06,78,East Tennessee State,Sagarin,2025-11-05T22:39:51.161394
+Howard,@ SC State,home,10.44,75,@ SC State,Sagarin,2025-11-05T22:39:51.161397
+South Dakota State,South,away,5.32,64,South Dakota State,Sagarin,2025-11-05T22:39:51.161400
+NC,@ Stony Brook,home,13.96,81,@ Stony Brook,Sagarin,2025-11-05T22:39:51.161402
+Tennessee,@ Tennessee-Martin,home,15.41,83,@ Tennessee-Martin,Sagarin,2025-11-05T22:39:51.161405
+McNeese,@ East Texas A&M,home,8.61,71,@ East Texas A&M,Sagarin,2025-11-05T22:39:51.161408
+Villanova,Towson,away,7.09,68,Villanova,Sagarin,2025-11-05T22:39:51.161410
+San Diego,Valparaiso,away,19.0,87,San Diego,Sagarin,2025-11-05T22:39:51.161413
+Wofford,VMI,away,13.27,80,Wofford,Sagarin,2025-11-05T22:39:51.161415
+Mercer,@ Western Carolina,home,0.63,52,@ Western Carolina,Sagarin,2025-11-05T22:39:51.161418
+Lindenwood,Western,away,6.06,66,Lindenwood,Sagarin,2025-11-05T22:39:51.161421
+Southern,@ Youngstown State,home,7.87,70,@ Youngstown State,Sagarin,2025-11-05T22:39:51.161424
+Merrimack,New,away,4.77,63,Merrimack,Sagarin,2025-11-05T22:39:51.161427
+Nicholls,@ UTRGV,home,5.02,63,@ UTRGV,Sagarin,2025-11-05T22:39:51.161430

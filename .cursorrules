@@ -1,0 +1,216 @@
+# College Football Prediction System - Cursor AI Rules
+
+## Project Overview
+This is a 12-layer college football game prediction system that combines statistical models, Vegas odds, special context factors, betting trends, and AI-powered analysis to generate weekly picks.
+
+## Core Architecture
+
+### Data Flow:
+1. Scrape 6+ data sources (models, rankings, odds, talent, trends)
+2. Filter noisy games (FCS vs FBS, low-volume leagues, service academies)
+3. Run 11-layer multi-model analysis with confidence scoring
+4. Generate AI narratives (Layer 12)
+5. Create HTML report with all intelligence
+
+### Critical Files:
+- `run_analysis.py` - Master orchestration script (RUN THIS)
+- `analysis/multi_model_analyzer.py` - Core 11-layer analysis engine
+- `analysis/ai_game_analyst.py` - Layer 12: AI narratives with web intel
+- `reports/weekly_report_generator.py` - HTML report builder
+- `data/web_intel_manual.json` - ⚠️ CRITICAL: Web search results storage
+- `config.ini` - API keys (The Odds API)
+
+## ⚠️ CRITICAL: Web Intelligence System
+
+### THE CHALLENGE:
+- Python scripts **CANNOT** directly call web_search tool
+- Only AI assistants (like me) can perform web searches
+- This is a fundamental limitation of the architecture
+
+### THE SOLUTION:
+**Hybrid System:**
+1. AI assistant performs web searches on demand
+2. Results saved to `data/web_intel_manual.json`
+3. Python reads JSON for web-verified intel
+4. Falls back to data-driven intel when unavailable
+
+### How to Add Web Intel:
+```
+User: "Search web for Ohio State @ Purdue"
+
+AI Should:
+1. Use web_search tool to find:
+   - Injury reports
+   - Weather forecasts  
+   - Recent storylines
+2. Update data/web_intel_manual.json:
+   {
+     "Ohio State@Purdue": {
+       "timestamp": "2025-11-XX",
+       "injury_intel": "...",
+       "weather": "...",
+       "storylines": "...",
+       "has_data": true
+     }
+   }
+3. Confirm to user
+```
+
+### Report Labels:
+- "🌐 Latest Intel (Web-Verified)" = Real web search results
+- "🌐 Latest Intel (Data-Driven)" = Analyzed from existing data
+
+## Common Commands
+
+### Generate Weekly Report (Standard):
+```bash
+python run_analysis.py
+```
+
+### With Web Intelligence:
+1. AI searches for top games
+2. Updates data/web_intel_manual.json
+3. Run:
+```bash
+python analysis/ai_game_analyst.py --web
+python reports/weekly_report_generator.py
+```
+
+### View Report:
+```bash
+start output/weekly_picks_latest.html
+```
+
+## Formatting Rules
+
+### ALWAYS use HTML tags in narratives:
+- ❌ `**text**` (markdown - doesn't render in HTML)
+- ✅ `<strong>text</strong>` (HTML - renders correctly)
+
+### Line breaks in intel sections:
+- Use `\n<br>• ` for bulleted lists in HTML context
+
+### No decimals in records:
+- ✅ `8-0` not `8.0-0.0`
+- Use `int()` conversion: `{int(wins)}-{int(losses)}`
+
+### Unicode in JSON:
+- Avoid `°` symbol (causes encoding issues)
+- Use `F` instead: `54F` not `54°F`
+
+## Data Sources (Layers 1-11)
+
+1. **Talisman Red** - Predictions & rankings
+2. **LazIndex** - Forecasts & rankings
+3. **Sagarin** - Predictions & rankings
+4. **Power Rankings Guru** - Guardrail validation
+5. **The Odds API** - Vegas lines (requires API key)
+6. **Home Field Advantage** - Special sauce
+7. **Momentum/Form** - Special sauce
+8. **Conference Strength** - Special sauce
+9. **Rest Days/Depth** - Special sauce
+10. **247 Sports Talent** - Recruiting rankings
+11. **TeamRankings** - ATS & O/U trends
+
+## Special Sauce Factors
+
+These boost confidence scores:
+- Home Field Advantage (+0.05-0.08)
+- Momentum Advantage (+0.04-0.08)
+- Conference Strength (+0.03)
+- Rest Days/Late Season Depth (+0.02-0.04)
+- Talent Composite (+0.02-0.05)
+
+## Troubleshooting
+
+### No Web Intel Showing:
+- Check `data/web_intel_manual.json` exists and has data
+- Remind user: "Web search requires AI assistant - I can search for you"
+
+### SSL Errors:
+- Already handled with `verify=False` in requests
+
+### Odds API 503:
+- User may be on corporate VPN
+- Suggest disconnecting or using manual odds
+
+### Selenium Errors:
+- System auto-installs ChromeDriver via webdriver-manager
+- Check: `pip install webdriver-manager`
+
+## When User Opens Fresh Session
+
+If user asks to "generate report" or "run analysis":
+
+1. Check if `data/web_intel_manual.json` exists
+2. If yes: `python run_analysis.py` works
+3. If no or empty: Ask if they want web intel added
+4. Offer to search top 10-15 games
+5. Run full pipeline
+
+## Output Files
+
+### Reports (what users care about):
+- `output/weekly_picks_latest.html` - Always current
+- `output/weekly_picks_YYYYMMDD_HHMMSS.html` - Historical
+
+### Data (intermediate):
+- `output/multi_model_analysis.csv` - Full analysis
+- `output/gold_picks.csv` - Top confidence picks
+- `output/ai_game_analyses.csv` - AI narratives
+
+## Code Style
+
+### Console Output:
+- Use `[SUCCESS]`, `[ERROR]`, `[INFO]` markers
+- Avoid Unicode emoji in print statements (causes Windows errors)
+- UTF-8 encoding already handled in scripts
+
+### HTML Output:
+- Emoji OK: 🔥, 🥶, 🌐, 🏥, 🌤️, 📰
+- Use `<strong>`, `<br>`, `<div>` tags
+- CSS classes defined in weekly_report_generator.py
+
+## Best Practices
+
+1. **Always offer to do web searches** when generating reports
+2. **Never assume** web intel exists - check file first
+3. **Update JSON correctly** - match team name format exactly
+4. **Test after changes** - run full pipeline to verify
+5. **Preserve timestamps** - helps with historical tracking
+
+## User's Goal
+
+Help them make statistically informed football picks by:
+- Aggregating multiple expert models
+- Adding Vegas odds context
+- Applying situational factors
+- Validating with betting trends
+- Enhancing with real-time web intelligence
+
+The system should feel professional, comprehensive, and trustworthy.
+
+## Quick Reference
+
+### Full Pipeline:
+```bash
+python run_analysis.py
+```
+
+### Add Web Intel:
+```
+AI: Search web for [teams]
+AI: Update data/web_intel_manual.json
+User: python analysis/ai_game_analyst.py --web
+User: python reports/weekly_report_generator.py
+```
+
+### View:
+```bash
+start output/weekly_picks_latest.html
+```
+
+---
+
+Remember: This system is portable, well-documented, and designed to work seamlessly across sessions. The web intelligence hybrid approach is intentional and necessary due to tool limitations.
+

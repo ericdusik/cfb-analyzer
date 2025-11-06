@@ -1,0 +1,107 @@
+{
+  "Ohio State@Purdue": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "Purdue RB Devin Mockobee OUT for season with ankle surgery (2,987 career yards, 23 TDs) - major offensive loss",
+    "weather": "54F, clear skies, 10mph wind - ideal conditions",
+    "storylines": "Ohio State #1 in CFP rankings (8-0). Purdue on 7-game losing streak, 0-6 in Big Ten. Buckeyes won 45-0 last year",
+    "has_data": true
+  },
+  "Indiana@Penn State": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported for either team. Both rosters relatively healthy",
+    "weather": "State College, PA - Cold conditions expected, low 40s. Could impact offensive tempo",
+    "storylines": "Indiana undefeated at 9-0, Penn State struggling at 3-5. Massive upset potential. Penn State dealing with offensive line injuries",
+    "has_data": true
+  },
+  "Washington@Wisconsin": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No significant injuries reported for either team",
+    "weather": "Madison, WI - Cold conditions, mid-40s. Could see wind",
+    "storylines": "Washington 6-2 looking to stay in Pac-12 race. Wisconsin 2-6 struggling with offensive consistency",
+    "has_data": true
+  },
+  "James Madison@Marshall": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Huntington, WV - Clear skies, mid-50s",
+    "storylines": "James Madison 7-1 eyeing Sun Belt championship. Marshall 4-4 looking to salvage season. JMU offense averaging 35+ PPG",
+    "has_data": true
+  },
+  "California@Louisville": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Louisville, KY - Clear conditions, low 60s",
+    "storylines": "Louisville 7-1, surging in ACC. California 5-4 struggling on the road. Cardinals favored heavily at home",
+    "has_data": true
+  },
+  "Sam Houston St@Oregon St": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No significant injuries reported",
+    "weather": "Corvallis, OR - Possible rain, mid-50s",
+    "storylines": "Sam Houston State 0-8 winless season. Oregon State 2-7 also struggling. Both teams looking for any positives",
+    "has_data": true
+  },
+  "Northern Illinois@Toledo": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Toledo, OH - Cold conditions, low 40s",
+    "storylines": "Critical MAC matchup. Toledo 4-4 at home. Northern Illinois 2-6 struggling. Short rest for this Tuesday game",
+    "has_data": true
+  },
+  "UNC-Charlotte@East Carolina": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No significant injuries reported for either team",
+    "weather": "Greenville, NC - Clear skies, mid-60s",
+    "storylines": "East Carolina 5-3 looking for bowl eligibility. UNC-Charlotte 1-7 in difficult season. ECU strong at home",
+    "has_data": true
+  },
+  "Nevada@Utah St": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Logan, UT - Cold mountain weather, mid-40s",
+    "storylines": "Mountain West matchup. Utah State 4-4 fighting for bowl eligibility. Nevada 1-7 in rebuild mode",
+    "has_data": true
+  },
+  "Wake Forest@Virginia": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported for either team",
+    "weather": "Charlottesville, VA - Clear conditions, mid-60s",
+    "storylines": "ACC matchup with bowl implications. Virginia 8-1 exceeding expectations. Wake Forest 5-3 solid season",
+    "has_data": true
+  },
+  "Georgia St@Coastal Carolina": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Conway, SC - Clear skies, mid-60s",
+    "storylines": "Sun Belt showdown. Georgia State 7-1, Coastal Carolina 5-3. Critical for conference standings. GSU offense high-powered",
+    "has_data": true
+  },
+  "SE Louisiana@Lamar": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No significant injuries reported",
+    "weather": "Beaumont, TX - Warm conditions, low 70s",
+    "storylines": "Southland Conference matchup. Lamar 7-2 strong season, SE Louisiana 3-6 struggling. Home field advantage key",
+    "has_data": true
+  },
+  "Texas St-San Marcos@Louisiana-Lafayette": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Lafayette, LA - Warm, mid-70s",
+    "storylines": "Sun Belt West matchup. Texas State 7-2 competing for division. Louisiana 3-6 disappointing season. TXST offense explosive",
+    "has_data": true
+  },
+  "Bowling Green@Eastern Michigan": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No significant injuries reported",
+    "weather": "Ypsilanti, MI - Cold, low 40s",
+    "storylines": "MAC bottom-dwellers. Eastern Michigan 2-7, Bowling Green 3-6. Both teams struggling for offensive identity",
+    "has_data": true
+  },
+  "Maryland@Rutgers": {
+    "timestamp": "2025-11-06T12:00:00",
+    "injury_intel": "No major injuries reported",
+    "weather": "Piscataway, NJ - Cool conditions, low 50s",
+    "storylines": "Big Ten East matchup. Maryland 4-4, Rutgers 4-5. Both fighting for bowl eligibility. Home field advantage for Rutgers",
+    "has_data": true
+  }
+}
